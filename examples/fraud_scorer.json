@@ -1,0 +1,10 @@
+{
+  "name": "Signup Fraud Scorer",
+  "version": "1.2.0",
+  "description": "Gradient-boosted model scoring new account signups for fraud risk.",
+  "model_details": {"type": "LightGBM", "owner": "Risk ML", "framework": "Python 3.11"},
+  "intended_use": ["Real-time risk scoring at account onboarding"],
+  "metrics": {"roc_auc": 0.972, "precision_at_1pct_fpr": 0.88, "recall": 0.79},
+  "limitations": ["Trained on US-region traffic only", "Degrades on novel device types"],
+  "ethical_considerations": ["Subject to fairness review across regions before launch"]
+}
